@@ -1,0 +1,15 @@
+{
+  "name": "blog-drafter",
+  "description": "Creates blog posts from Claude Code session context for cruxcapacity.com",
+  "owner": {
+    "name": "Frank Shotwell"
+  },
+  "plugins": [
+    {
+      "name": "blog-drafter",
+      "description": "Creates blog posts from Claude Code session context for cruxcapacity.com",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
