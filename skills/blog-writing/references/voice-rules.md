@@ -1,6 +1,6 @@
 # Crux Capacity Blog Voice Rules
 
-Consolidated from www-cruxcapacity CLAUDE.md and blog-writer design doc. This is the single source of writing rules for blog post generation.
+Consolidated from www-cruxcapacity CLAUDE.md and blog-drafter design doc. This is the single source of writing rules for blog post generation.
 
 ## Voice
 
