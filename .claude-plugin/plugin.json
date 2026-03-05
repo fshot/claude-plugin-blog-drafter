@@ -1,0 +1,5 @@
+{
+  "name": "blog-writer",
+  "description": "Creates blog posts from Claude Code session context for cruxcapacity.com",
+  "version": "0.1.0"
+}
